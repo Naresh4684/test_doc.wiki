@@ -1,3 +1,3 @@
 | Dataset ID | Name | Source System | Path Pattern | Schema Registry | Owner | Classification |
-| D-SALES-ORD-RCV | Orders Received (Raw) | SAP ECC | abfss://sales-raw@contosoldl/pos/YYYY/MM/DD/*.json | orders_received:v1 | [alice.sales@contoso.com](mailto:alice.sales@contoso.com) | Confidential (No PII) |
+| "D-SALES-ORD-RCV":https://github.com/Naresh4684/test_doc/wiki/D%E2%80%90SALES%E2%80%90ORD%E2%80%90RCV | Orders Received (Raw) | SAP ECC | abfss://sales-raw@contosoldl/pos/YYYY/MM/DD/*.json | orders_received:v1 | [alice.sales@contoso.com](mailto:alice.sales@contoso.com) | Confidential (No PII) |
 | D-SALES-WMS-SNAP | Inventory Snapshot | WMS | abfss://sales-raw@contosoldl/wms/snapshots/YYYY/MM/DD/*.parquet | wms_snapshot:v1 | [ben.wms@contoso.com](mailto:ben.wms@contoso.com) | Confidential |
