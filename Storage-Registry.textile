@@ -1,5 +1,5 @@
 A consolidated list of all storage accounts, buckets, file repositories, or shares used across environments.
 
 | Storage ID | Storage Type | Environments | Owner | Purpose / Notes |
-| S-SALES-ADLS | Azure Data Lake Gen2 | DEV, QA, PROD | [platform-ops@contoso.com](mailto:platform-ops@contoso.com) | Sales & Inventory raw  |
+| "S-SALES-ADLS":https://github.com/Naresh4684/test_doc/wiki/S%E2%80%90SALES%E2%80%90ADLS | Azure Data Lake Gen2 | DEV, QA, PROD | [platform-ops@contoso.com](mailto:platform-ops@contoso.com) | Sales & Inventory raw  |
 | S-SHAREPOINT | SharePoint Online Folder | DEV, QA, PROD | [dataeng@contoso.com](mailto:dataeng@contoso.com) | Business-exposed reports and extracts |
