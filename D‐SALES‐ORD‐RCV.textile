@@ -1,0 +1,8 @@
+### Dataset: D-SALES-ORD-RCV
+
+| Field Name | Type | Nullable | Description | Example | Sensitivity | Owner |
+| --- | --- | --- | --- | --- | --- | --- |
+| order_id | string | No | Unique order identifier | ORD-20251118-0001 | Not Sensitive | [alice.sales@contoso.com](mailto:alice.sales@contoso.com) |
+| customer_id | string | No | Customer business identifier | CUST-1001 | Confidential | [alice.sales@contoso.com](mailto:alice.sales@contoso.com) |
+| order_date | datetime | No | Order timestamp (UTC) | 2025-11-18T07:12:00Z | Not Sensitive | [alice.sales@contoso.com](mailto:alice.sales@contoso.com) |
+| order_amount | decimal | Yes | Total order value | 1250.50 | Confidential | [alice.sales@contoso.com](mailto:alice.sales@contoso.com) |
